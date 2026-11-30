@@ -60,12 +60,12 @@ flowchart TD
 
 ## 📚 Topics Covered
 
-- [ ] **Testing Fundamentals:** SDLC, QA, SIT, UAT, Agile, Waterfall, JIRA, XRay, Confluence
-- [ ] **Core Java:** Syntax, variables, control flow, arrays, methods, OOP, Collections, Streams, Lambdas, exceptions and Java I/O
-- [ ] **Design Patterns:** Singleton, Builder and configuration management
-- [ ] **Maven:** Dependencies, lifecycle, plugins, profiles, multi-module projects and Nexus
-- [ ] **Git & GitHub:** Cloning, commits, branches, fetch, pull, merge, rebase and conflict resolution
-- [ ] **Selenium:** WebDriver, locators, waits, browser interactions, dropdowns, frames, windows, screenshots and POM
+- [X] **Testing Fundamentals:** SDLC, QA, SIT, UAT, Agile, Waterfall, JIRA, XRay, Confluence
+- [X] **Core Java:** Syntax, variables, control flow, arrays, methods, OOP, Collections, Streams, Lambdas, exceptions and Java I/O
+- [-] **Design Patterns:** Singleton, Builder and configuration management
+- [X] **Maven:** Dependencies, lifecycle, plugins, profiles, multi-module projects and Nexus
+- [X] **Git & GitHub:** Cloning, commits, branches, fetch, pull, merge, rebase and conflict resolution
+- [-] **Selenium:** WebDriver, locators, waits, browser interactions, dropdowns, frames, windows, screenshots and POM
 - [ ] **TestNG:** Annotations, assertions, groups, DataProviders, listeners and parameterization
 - [ ] **Playwright:** Setup, configuration, UI interactions, synchronization and test execution
 - [ ] **API Testing:** REST, HTTP methods, status codes, Postman, REST Assured, authentication, JSON/XML and schema validation
