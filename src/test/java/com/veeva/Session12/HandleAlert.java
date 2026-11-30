@@ -1,4 +1,4 @@
-package com.veeva.Session6;
+package com.veeva.Session12;
 
 import org.openqa.selenium.Alert;
 import org.openqa.selenium.By;

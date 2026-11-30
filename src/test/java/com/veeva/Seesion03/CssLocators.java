@@ -1,4 +1,4 @@
-package com.veeva.Seesion3;
+package com.veeva.Seesion03;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;

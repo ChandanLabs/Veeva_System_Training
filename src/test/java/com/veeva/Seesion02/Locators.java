@@ -1,4 +1,4 @@
-package com.veeva.Seesion2;
+package com.veeva.Seesion02;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
 import org.openqa.selenium.By;
@@ -6,7 +6,7 @@ import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 
-    public class Main {
+    public class Locators {
         static void main() throws InterruptedException {
             WebDriverManager.chromedriver().setup();
             WebDriver driver=new ChromeDriver();

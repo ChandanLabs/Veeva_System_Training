@@ -1,11 +1,9 @@
-package com.veeva.Seesion1;
+package com.veeva.Seesion01;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
-import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 
-import static java.lang.Thread.currentThread;
 import static java.lang.Thread.sleep;
 
 public class Task1 {
