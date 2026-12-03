@@ -47,5 +47,5 @@
 
 ### 🏆 Industry Best Practices
 * **Centralize Dependency Versions:** Define versions inside `<properties>` (e.g., `${selenium.version}`) so upgrades are managed in one place.
-* **Clean Version Control (`.gitignore`):** Always ignore `target/`, `.idea/`, `.settings/`, and `.classpath` so only source code and `pom.xml` are tracked in Git.
+* **Clean Version Control (`../../../../../../.gitignore`):** Always ignore `../../../../../../target`, `.idea/`, `.settings/`, and `.classpath` so only source code and `pom.xml` are tracked in Git.
 * **Force Dependency Refresh:** Use `mvn clean install -U` (or IDE Maven Reload) when updating library versions.
