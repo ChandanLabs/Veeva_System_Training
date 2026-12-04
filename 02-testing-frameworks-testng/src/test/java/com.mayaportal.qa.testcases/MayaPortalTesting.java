@@ -1,7 +1,9 @@
-package Tests;
+package com.mayaportal.qa.testcases;
 
-import Pages.MayaPortal;
-import Pages.MayaPortalLogin;
+
+import com.mayaportal.qa.pages.MayaPortal;
+import com.mayaportal.qa.pages.MayaPortalLogin;
+
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
