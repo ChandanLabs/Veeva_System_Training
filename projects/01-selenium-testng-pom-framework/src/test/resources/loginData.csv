@@ -1,0 +1,21 @@
+username,password,expectedResult
+standard_user,secret_sauce,SUCCESS
+problem_user,secret_sauce,SUCCESS
+visual_user,secret_sauce,SUCCESS
+locked_out_user,secret_sauce,Sorry, this user has been locked out.
+,,Username is required
+,secret_sauce,Username is required
+standard_user,,Password is required
+invalid_user,wrong_pass,Username and password do not match
+standard_user,wrong_pass,Username and password do not match
+invalid_user,secret_sauce,Username and password do not match
+STANDARD_USER,secret_sauce,Username and password do not match
+standard_user,SECRET_SAUCE,Username and password do not match
+ standard_user,secret_sauce,Username and password do not match
+standard_user ,secret_sauce,Username and password do not match
+   ,   ,Username and password do not match
+' OR '1'='1,secret_sauce,Username and password do not match
+<script>alert(1)</script>,secret_sauce,Username and password do not match
+../../../etc/passwd,secret_sauce,Username and password do not match
+user_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,secret_sauce,Username and password do not match
+üser_ñame,pässwörd,Username and password do not match

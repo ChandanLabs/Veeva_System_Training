@@ -7,28 +7,28 @@ import org.openqa.selenium.WebElement;
 
 public class LoginPage extends BasePage {
 
-    protected LoginPage(WebDriver driver) {
+    public LoginPage(WebDriver driver) {
         super(driver);
     }
 
-    By userName = By.id("username");
+    By userName = By.id("user-name");
     By passWord = By.id("password");
     By btn = By.id("login-button");
 
-    public void enterUserName(String username) {
+    private void enterUserName(String username) {
         sendText(userName, username);
 
     }
 
-    public void enterPassword(String password) {
+    private void enterPassword(String password) {
         sendText(passWord, password);
     }
 
-    public void clickLogin() {
+    private void clickLogin() {
         click(btn);
     }
 
-    public InventoryPage loginAsValidUser(String username, String password) {
+    public InventoryPage login(String username, String password) {
         enterUserName(username);
         enterPassword(password);
         clickLogin();

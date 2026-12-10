@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [All Test Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="C:/Users/chandan2005/IdeaProjects/VeevaTesting/projects/01-selenium-testng-pom-framework(failed)">
+    <classes>
+      <class name="com.qa.tests.LoginPageTest">
+        <methods>
+          <include name="validateLoginPage" invocation-numbers="3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.qa.tests.LoginPageTest -->
+    </classes>
+  </test> <!-- C:/Users/chandan2005/IdeaProjects/VeevaTesting/projects/01-selenium-testng-pom-framework(failed) -->
+</suite> <!-- Failed suite [All Test Suite] -->

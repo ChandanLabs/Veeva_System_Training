@@ -3,6 +3,10 @@
 <suite name="All Test Suite">
     <test verbose="2" preserve-order="true"
           name="C:/Users/chandan2005/IdeaProjects/VeevaTesting/projects/01-selenium-testng-pom-framework">
-        <classes/>
+        <classes>
+            <class name="com.qa.tests.LoginPageTest"/>
+            <class name="com.qa.tests.InventoryPageTest"/>
+            <class name="com.qa.tests.CartPageTest"/>
+        </classes>
     </test>
 </suite>
