@@ -62,19 +62,19 @@ flowchart TD
 
 - [X] **Testing Fundamentals:** SDLC, QA, SIT, UAT, Agile, Waterfall, JIRA, XRay, Confluence
 - [X] **Core Java:** Syntax, variables, control flow, arrays, methods, OOP, Collections, Streams, Lambdas, exceptions and Java I/O
-- [-] **Design Patterns:** Singleton, Builder and configuration management
+- [x] **Design Patterns:** Singleton, Builder and configuration management
 - [X] **Maven:** Dependencies, lifecycle, plugins, profiles, multi-module projects and Nexus
 - [X] **Git & GitHub:** Cloning, commits, branches, fetch, pull, merge, rebase and conflict resolution
-- [-] **Selenium:** WebDriver, locators, waits, browser interactions, dropdowns, frames, windows, screenshots and POM
-- [ ] **TestNG:** Annotations, assertions, groups, DataProviders, listeners and parameterization
-- [ ] **Playwright:** Setup, configuration, UI interactions, synchronization and test execution
+- [x] **Selenium:** WebDriver, locators, waits, browser interactions, dropdowns, frames, windows, screenshots and POM
+- [x] **TestNG:** Annotations, assertions, groups, DataProviders, listeners and parameterization
+- [x] **Playwright:** Setup, configuration, UI interactions, synchronization and test execution
 - [ ] **API Testing:** REST, HTTP methods, status codes, Postman, REST Assured, authentication, JSON/XML and schema validation
 - [ ] **BDD:** Gherkin, Cucumber, feature files, scenarios, step definitions, tags and hooks
 - [ ] **Jenkins:** Jobs, pipelines, triggers, SCM polling, webhooks and failure analysis
 - [ ] **AWS:** EC2, S3, EBS, AMI, Lambda, ECS, EKS, ECR and AWS CLI
-- [ ] **SQL & RDBMS:** DDL, DML, DCL, TCL, joins, constraints and normalization
+- [x] **SQL & RDBMS:** DDL, DML, DCL, TCL, joins, constraints and normalization
 - [ ] **Linux:** Commands, permissions, file operations, logs, resource monitoring and shell scripting
-- [ ] **AI Tools:** Gemini, Claude, CLI workflows, Markdown, agents, skills and MCP
+- [x] **AI Tools:** Gemini, Claude, CLI workflows, Markdown, agents, skills and MCP
 
 ## 🧪 Practical Work
 
