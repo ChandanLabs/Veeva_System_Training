@@ -14,8 +14,11 @@ public class InventoryPageTest extends BaseTest {
     public void loginFirst() {
         LoginPage loginPage = new LoginPage(driver);
         loginPage.login("standard_user", "secret_sauce");
-        inventoryPage = new InventoryPage(driver);
+
+//        InventoryPage inventoryPage = new InventoryPage(driver);
+          inventoryPage = new InventoryPage(driver);
     }
+
 
     @Test(priority = 1)
     public void verifyProductsPage() {
@@ -30,5 +33,25 @@ public class InventoryPageTest extends BaseTest {
 
         inventoryPage.removeBackpackFromCart();
         Assert.assertEquals(inventoryPage.getCartBadgeCount(), "0");
+
+
+        inventoryPage.addBikeLightBtnToCart();
+        Assert.assertEquals(inventoryPage.getCartBadgeCount(), "1");
+
+        inventoryPage.removeBikeLightBtnFromCart();
+        Assert.assertEquals(inventoryPage.getCartBadgeCount(), "0");
+
+        inventoryPage.addBoltTshirtToCart();
+        Assert.assertEquals(inventoryPage.getCartBadgeCount(), "1");
+
+        inventoryPage.removeBoltTshirtFromCart();
+        Assert.assertEquals(inventoryPage.getCartBadgeCount(), "0");
+
+        inventoryPage.addFleeceJacketToCart();
+        Assert.assertEquals(inventoryPage.getCartBadgeCount(), "1");
+
+        inventoryPage.removeFleeceJacketFromCart();
+        Assert.assertEquals(inventoryPage.getCartBadgeCount(), "0");
+
     }
 }

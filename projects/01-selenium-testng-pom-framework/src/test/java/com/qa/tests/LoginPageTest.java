@@ -1,6 +1,7 @@
 package com.qa.tests;
 import com.qa.*;
 import com.qa.pages.LoginPage;
+import com.qa.dataproviders.LoginDataProviders;
 import com.qa.utils.ConfigReader;
 import com.qa.utils.CsvUtils;
 import org.openqa.selenium.WebDriver;
@@ -16,18 +17,35 @@ import java.time.Duration;
 
 public class LoginPageTest extends BaseTest{
 
+    @Test(priority = 1)
+    public void loginBtnTest() {
+        LoginPage loginPage = new LoginPage(driver);
+        Assert.assertTrue(loginPage.enabled(loginPage.btn));
+    }
+
 //    private static final Logger log = LoggerFactory.getLogger(LoginPageTest.class);
 
-    @Test(dataProvider = "loginData")
+    @Test(dependsOnMethods = "loginBtnTest",
+            dataProvider = "loginData",
+            dataProviderClass = LoginDataProviders.class)
     public void validateLoginPage(String Uname, String pwd, String message) {
         LoginPage loginpage = new LoginPage(driver);
+
 
 //        loginpage.enterUserName("chandan");
 //        loginpage.enterPassword("chandan@123");
 
         loginpage.login(Uname, pwd);
+
         String currentURL = driver.getCurrentUrl();
-        Assert.assertEquals(currentURL, "https://www.saucedemo.com/inventory.html");
+//        Assert.assertEquals(currentURL, "https://www.saucedemo.com/inventory.html");
+        if (message.equals("SUCCESS")) {
+            Assert.assertTrue(currentURL.contains("inventory.html"));
+        }
+        else {
+            String actual_error = loginpage.getError();
+            Assert.assertEquals(actual_error, message);
+        }
 
     }
 
@@ -42,9 +60,4 @@ public class LoginPageTest extends BaseTest{
 //        };
 //    }
 
-    @DataProvider(name = "loginData")
-    public Object[][] logiDetails() {
-        String path = System.getProperty("user.dir")+"\\src\\test\\resources\\loginData.csv";
-        return CsvUtils.readCSVData(path);
-    }
 }

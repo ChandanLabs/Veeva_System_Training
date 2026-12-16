@@ -21,11 +21,14 @@ public class CartPageTest extends BaseTest {
     @Test
     public void verifyItemInCartAndProceedToCheckout() {
         inventoryPage.addBackpackToCart();
-        CartPage cartPage = inventoryPage.goToCart();
 
+        CartPage cartPage = inventoryPage.goToCart();
         Assert.assertEquals(cartPage.getCartItemName(), "Sauce Labs Backpack");
 
         cartPage.clickCheckout();
         Assert.assertTrue(driver.getCurrentUrl().contains("checkout-step-one.html"));
+
+        CartPage cartPage1 = inventoryPage.goToCart();
+
     }
 }
