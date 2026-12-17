@@ -7,24 +7,12 @@ import org.openqa.selenium.WebDriver;
 public class InventoryPage extends BasePage {
 
     // 1. Locators for elements on the Inventory Page
-     By pageTitle = By.className("title");
-     By allProductNames = By.className("inventory_item_name");
-
-     By addBackpackBtn = By.id("add-to-cart-sauce-labs-backpack");
-     By addBikeLightBtn = By.id("add-to-cart-sauce-labs-bike-light");
-     By addBoltTshirt = By.id("add-to-cart-sauce-labs-bolt-t-shirt");
-     By addFleeceJacket = By.id("add-to-cart-sauce-labs-fleece-jacket");
-     By addLabOnesie = By.id("add-to-cart-sauce-labs-onesie");
-
-
-     By removeBackpackBtn = By.id("remove-sauce-labs-backpack");
-     By removeBikeLightBtn = By.id("remove-sauce-labs-bike-light");
-     By removeBoltTshirt = By.id("remove-sauce-labs-bolt-t-shirt");
-     By removeFleeceJacket = By.id("remove-sauce-labs-fleece-jacket");
-     By removeLabOnesie = By.id("remove-sauce-labs-onesie");
-
-     By cartBadge = By.className("shopping_cart_badge");
-     By cartIcon = By.className("shopping_cart_link");
+    private By pageTitle          = By.className("title");
+    private By allProductNames    = By.className("inventory_item_name");
+    private By addBackpackBtn     = By.id("add-to-cart-sauce-labs-backpack");
+    private By removeBackpackBtn  = By.id("remove-sauce-labs-backpack");
+    private By cartBadge          = By.className("shopping_cart_badge");
+    private By cartIcon           = By.className("shopping_cart_link");
 
     // 2. Constructor
     public InventoryPage(WebDriver driver) {
@@ -36,6 +24,7 @@ public class InventoryPage extends BasePage {
         return getText(pageTitle);
     }
 
+    // 4. Count how many products are displayed on the page
     public int getProductCount() {
         return driver.findElements(allProductNames).size();
     }
@@ -48,31 +37,6 @@ public class InventoryPage extends BasePage {
         click(removeBackpackBtn);
     }
 
-    public void addBikeLightBtnToCart() {
-        click(addBikeLightBtn);
-    }
-
-    public void removeBikeLightBtnFromCart() {
-        click(removeBikeLightBtn);
-    }
-
-    public void addBoltTshirtToCart() {
-        click(addBoltTshirt);
-    }
-
-    public void removeBoltTshirtFromCart() {
-        click(removeBoltTshirt);
-    }
-
-    public void addFleeceJacketToCart() {
-        click(addFleeceJacket);
-    }
-
-    public void removeFleeceJacketFromCart() {
-        click(removeFleeceJacket);
-    }
-
-
     public String getCartBadgeCount() {
         if (!driver.findElements(cartBadge).isEmpty()) {
             return getText(cartBadge);
@@ -83,7 +47,6 @@ public class InventoryPage extends BasePage {
     // 8. Click the cart icon to go to CartPage
     public CartPage goToCart() {
         click(cartIcon);
-
         return new CartPage(driver);
     }
 }
