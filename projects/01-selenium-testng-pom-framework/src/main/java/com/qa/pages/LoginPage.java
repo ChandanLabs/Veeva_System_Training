@@ -13,7 +13,8 @@ public class LoginPage extends BasePage {
 
     By userName = By.id("user-name");
     By passWord = By.id("password");
-    By btn = By.id("login-button");
+    public final By btn = By.id("login-button");
+    By error = By.xpath("//h3[@data-test='error']");
 
     private void enterUserName(String username) {
         sendText(userName, username);
@@ -27,6 +28,11 @@ public class LoginPage extends BasePage {
     private void clickLogin() {
         click(btn);
     }
+
+    public String getError() {
+        return getText(error);
+    }
+
 
     public InventoryPage login(String username, String password) {
         enterUserName(username);

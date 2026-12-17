@@ -28,6 +28,11 @@ public class BasePage {
         element.click();
     }
 
+    public boolean enabled(By Locator) {
+        WebElement element = waitForElementVisibility(Locator);
+        return element.isEnabled();
+    }
+
     protected void sendText(By Locator, String text) {
         WebElement element = waitForElementVisibility(Locator);
         element.clear();
