@@ -7,6 +7,13 @@
     <groupId>org.example</groupId>
     <artifactId>VeevaTesting</artifactId>
     <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <modules>
+        <module>framework-core</module>
+        <module>web-tests</module>
+        <module>api-tests</module>
+        <module>web-tests</module>
+    </modules>
 
     <properties>
 
